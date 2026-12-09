@@ -55,6 +55,12 @@ The company does not know for sure **which factors make deliveries slow**, so it
 
 **Main takeaway:** late deliveries are driven more by **order conditions** (distance, traffic, weather, restaurant prep time) than by the courier. Distance and prep time can be controlled by the company; weather and traffic cannot, but they can be anticipated.
 
+## Power BI Dashboard
+
+![Dashboard overview](images/dashboard_overview.png)
+
+![Dashboard key insights](images/dashboard_key_insights.png)
+
 ## Recommendations
 
 | # | Recommendation | Based on |
